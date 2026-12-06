@@ -2410,7 +2410,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>leapbtw/uxplay-windows</span>
-                                        <span>starred 7 hours ago</span>
+                                        <span>starred 15 hours ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">FREE AirPlay to Windows PC</div>
