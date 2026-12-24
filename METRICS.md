@@ -2415,7 +2415,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>Kaliiiiiiiiii-Vinyzu/patchright</span>
-                                        <span>starred 7 days ago</span>
+                                        <span>starred 8 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Undetected version of the Playwright testing and automation library.</div>
@@ -2468,7 +2468,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>ArthurHeitmann/arctic_shift</span>
-                                        <span>starred 7 days ago</span>
+                                        <span>starred 8 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Making Reddit data accessible to researchers, moderators and everyone else.  Interact with the data through large dumps, an API or web interface.</div>
